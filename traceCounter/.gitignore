@@ -1,0 +1,6 @@
+# Results copied from wildmolasses; never commit them
+data/
+report/
+report-census/
+check-report/
+charts/
