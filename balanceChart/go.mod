@@ -4,8 +4,8 @@ module github.com/TrueBlocks/trueblocks-examples/balanceChart/v6
 go 1.26.12
 
 require (
-	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.1
-	github.com/TrueBlocks/trueblocks-sdk/v6 v6.9.1
+	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.2
+	github.com/TrueBlocks/trueblocks-sdk/v6 v6.9.2
 	github.com/bykof/gostradamus v1.1.2
 	gonum.org/v1/plot v0.17.0
 )

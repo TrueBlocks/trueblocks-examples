@@ -3,13 +3,13 @@ module github.com/TrueBlocks/trueblocks-examples/simple/v6
 // Go Version
 go 1.26.12
 
-require github.com/TrueBlocks/trueblocks-sdk/v6 v6.9.1
+require github.com/TrueBlocks/trueblocks-sdk/v6 v6.9.2
 
 require (
 	github.com/0xPolygonHermez/zisk/ziskasm/lang/go v0.0.0-20261103142117-f557332704da // indirect
 	github.com/Microsoft/go-winio v0.6.4 // indirect
 	github.com/ProjectZKM/Ziren/crates/go-runtime/zkvm_runtime v0.0.0-20261218101444-82f394b110a9 // indirect
-	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.1 // indirect
+	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.2 // indirect
 	github.com/alecthomas/participle/v2 v2.1.4 // indirect
 	github.com/bits-and-blooms/bitset v1.30.1 // indirect
 	github.com/blang/semver/v4 v4.0.0 // indirect

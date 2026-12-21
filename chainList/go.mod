@@ -3,7 +3,7 @@ module github.com/TrueBlocks/trueblocks-examples/chainList/v6
 // Go Version
 go 1.26.12
 
-require github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.1
+require github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.2
 
 require (
 	github.com/bykof/gostradamus v1.1.2 // indirect

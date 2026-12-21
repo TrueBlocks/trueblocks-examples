@@ -4,7 +4,7 @@ module github.com/TrueBlocks/trueblocks-examples/fourBytes/v6
 go 1.26.12
 
 require (
-	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.1
+	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.2
 	github.com/ethereum/go-ethereum v1.17.11
 	github.com/panjf2000/ants/v2 v2.12.1
 	github.com/spf13/cobra v1.10.2
