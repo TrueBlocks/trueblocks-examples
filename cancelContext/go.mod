@@ -4,8 +4,8 @@ module github.com/TrueBlocks/trueblocks-examples/cancelContext/v6
 go 1.26.12
 
 require (
-	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.0
-	github.com/TrueBlocks/trueblocks-sdk/v6 v6.9.0
+	github.com/TrueBlocks/trueblocks-chifra/v6 v6.9.1
+	github.com/TrueBlocks/trueblocks-sdk/v6 v6.9.1
 )
 
 require (
@@ -37,7 +37,6 @@ require (
 	github.com/ipfs/boxo v0.43.0 // indirect
 	github.com/ipfs/go-cid v0.6.2 // indirect
 	github.com/ipfs/go-ipfs-api v0.7.0 // indirect
-	github.com/klauspost/compress v1.20.1 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.2 // indirect
 	github.com/libp2p/go-buffer-pool v0.1.0 // indirect
 	github.com/libp2p/go-flow-metrics v0.3.0 // indirect
@@ -58,7 +57,6 @@ require (
 	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/supranational/blst v0.3.17 // indirect
-	github.com/xrash/smetrics v0.0.0-20261013231157-39c47d93efba // indirect
 	go.mongodb.org/mongo-driver v1.17.10 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
 	go.opentelemetry.io/otel v1.48.0 // indirect
